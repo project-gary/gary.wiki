@@ -1,4 +1,4 @@
-What can the cluster do?
+What can the cluster do?  These things should probably be exposed through the external message bus or whatever protocol the cluster API is exposed on.  I initially like the idea of putting messages on a bus, since that allows for one mechanism which can be used to both control the cluster and for the cluster to report status.  Maybe external applications just subscribe to the cluster and get permission to send control messages, monitor state, etc, so there's a single interface for monitoring, controlling, etc?  Or maybe that's dumb and persistent http connections make more sense - either way, I think it'd be good to have external tools be able to be event-driven. :D
 
 # Manage cluster nodes
 
