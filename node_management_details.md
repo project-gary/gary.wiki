@@ -2,7 +2,7 @@ A node communicates with other nodes using a modular communication mechanism.  T
 
 A node needs to be able to:
 * receive API calls
-* notify a peer of the current master node
+* notify a peer of the current master node (@Klaven if we use gossip we don't have to worry about this "cluster master"... just a thought)
 * get a list of nodes matching a set of filters
 * participate in a heartbeat with its assigned monitor (both cluster monitor and application instance monitor(s))
 * report statistics up the heirarchy (app to app monitor, node to cluster monitor, leader to external via message bus / log?)
