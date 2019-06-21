@@ -2,7 +2,7 @@ What can the cluster do?
 
 # Manage cluster nodes
 
-A cluster is a group of nodes.  There needs to be a way to manage that group.  [details](node_communication)
+A cluster is a group of nodes.  There needs to be a way to manage that group.  [details](node_management_details)
 
 ## add cluster node
 
